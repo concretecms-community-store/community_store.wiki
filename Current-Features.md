@@ -18,4 +18,5 @@
 - Can work with products prices both inclusive and exclusive of tax
 - Catalogue mode (hides cart/checkout features)
 - Stripe, Paypal and 'Invoice' payment methods
+- Pluggable shipping calculations/methods
 - Concrete5 'Events', fired when orders are placed and when products are added/edited/deleted
