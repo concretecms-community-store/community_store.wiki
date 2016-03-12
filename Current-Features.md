@@ -1,0 +1,22 @@
+# Current Features
+- Includes An individual Product block, a Product List block and Utility Links block (links to cart and checkout).
+- The ability to add and manage products and view orders via the dashboard.
+- A single page checkout process, where billing and shipping details can be entered, a shipping method selected and a payment method chosen and used.
+- Products can be placed in groups, as well as categorised under pages
+- Multiple Product images, with lightbox option
+- Ability to display products in grid (1-4 per row), sorting and pagination options
+- Automatic discounts, reusable and one-time discount codes, deducting both fixed value and perctages off of orders
+- Guest and forced login/register checkout modes
+- The ability to create new user accounts on purchase, adding the user to one or more user groups ('memberships')
+- Digital downloads
+- Both a popup cart and dedicated cart page
+- Product options and variations (e.g. for product sizes, colour combinations), product attributes
+- Stock level tracking and restricting, both for product and combinations of options ('variations')
+- Product options can have different prices, shipping values and images
+- Included flexible shipping calculations, including free shipping options
+- Sales statistics and reports
+- Ability to apply multiple tax classes and rates
+- Can work with products prices both inclusive and exclusive of tax
+- Catalogue mode (hides cart/checkout features)
+- Stripe, Paypal and 'Invoice' payment methods
+- Concrete5 'Events', fired when orders are placed and when products are added/edited/deleted
