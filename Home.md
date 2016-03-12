@@ -2,11 +2,12 @@
 
 Community Store is a free and open-source online shop/cart add-on for the content management system concrete5.
 
-The add-on includes common online shop components such as a shopping cart, product lists, a checkout mechanism and ways to track orders.
-It is not a stand-alone system - it integrates tightly with concrete5, with blocks and pages uses to present products.
+The add-on includes common online shop components such as a shopping cart, product lists, a checkout mechanism and ways to track orders. It is not a stand-alone system - it integrates tightly with concrete5, with blocks and pages uses to present products.
+
+There is a 'core' Community Store package, which can then be expanded with further add-ons. Therefore the concrete5-community-store organisation contains multiple projects - https://github.com/concrete5-community-store 
 
 ## What are its goals?
-This add-on aims:
+Community Store aims:
 - To be richly featured and able to be used to solve a variety of ecommerce related purposes, providing a high level of flexibility.
 The add-on could also be seen as ecommerce 'toolkit' for concrete5.
 - To present sensible defaults but not insist on any particular shop configuration or layout
