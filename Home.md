@@ -1,4 +1,4 @@
-# What is Community Store?
+## What is Community Store?
 
 Community Store is a free and open-source online shop/cart add-on for the content management system concrete5.
 
