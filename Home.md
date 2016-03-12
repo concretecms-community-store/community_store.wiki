@@ -13,7 +13,7 @@ The add-on could also be seen as ecommerce 'toolkit' for concrete5.
 - To have all interface components be compatible with concrete5's default 'Elemental' theme
 - To be easy for developers to override/customise, for use with custom themes/projects
 - To able to be extended easily, through further add-ons or the store's event hooks
-- To  cleanly written code, adhearing to both PHP and concrete5's best practices
+- To  cleanly written code, adhering to both PHP and concrete5's best practices
 - To quickly address bugs when discovered and provide a clean upgrade process
 - To be fully translatable
 - To be well documented, with real code examples
@@ -28,7 +28,7 @@ If you have never used concrete5 before or have never set up an online shop befo
 Please just be aware and consider the risks of using software that will continue to evolve over time, to address found bugs and add new features. If you aren't at least comfortable with doing manual add-on updates for concrete5, or taking backups of your site than you probably should consider using a different solution, or at least engaging a concrete5 developer who can assist you.
 
 ## Who is developing it?
-Multiple members of the concrete5 community are continuing the development of this add-on, members that experienced with concrete5 development and best practices. These members are assisting on a volentary basis.
+Multiple members of the concrete5 community are continuing the development of this add-on, members that experienced with concrete5 development and best practices. These members are assisting on a voluntary basis.
 
 ## Can it be used now, in 'production'?
 In short, yes - the code base is now stable, with most features working well. It does offer a complete online shop experience, including the ability to process transactions via Stripe and Paypal.
@@ -51,5 +51,4 @@ If you decide to raise an issue on github to seek assistance, please only do so 
 - Or, you believe instructions are unclear or incorrect and this is causing confusion
 - Or, you believe your discussion will help the broader community into the future
 
-Please include detail as to what you are experiencing, including error messages and what you done to try to resolve the issue.
-Remember that the issues list on github is NOT a support forum - it is a way to track issues within the project.
+Please include detail as to what you are experiencing, including error messages and what you done to try to resolve the issue. Remember that the issues list on github is NOT a support forum - it is a way to track bugs, issues and feature development within the project.
