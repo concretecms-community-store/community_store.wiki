@@ -2,8 +2,9 @@ There are many ways that you can contribute to this project, many of which do no
 You can help by:
 - Testing out features and reporting any bugs that you find in the issue tracker
 - Performing validation tests on forms, checking error messages
-- Being a part of discussions
+- Providing advice and experience through discussions of issues
 - Fixing spelling mistakes and grammatical errors
+- Providing and correct translations
 - Validating HTML output and making corrections
 - Making user interface improvements, including improving error messages and labels
 - Replacing deprecated or outdated pieces of code
@@ -22,3 +23,5 @@ If you wish to contribute a code fix or feature, you will need to:
 After this has been done your code my be critiqued for correctness. You can make further changes by committed further changes to your branch. Once ready, your contribution will be merged into the 'master' branch and considered part of the current codebase. After this has occurred you can safely delete your branch.
 
 It is suggested that your pull requests feature one fix or feature at a time, rather than a long list of unrelated changes. Smaller pull requests are easier to review, but helps to also avoid issues where one aspect is rejected whilst the rest of the pull request is ready to be merged.
+
+When submitting code, remember to wrap all strings in a t() function, so that text can be translated.
