@@ -15,8 +15,9 @@ The add-on could also be seen as ecommerce 'toolkit' for concrete5.
 - To able to be extended easily, through further add-ons or the store's event hooks
 - To  cleanly written code, adhering to both PHP and concrete5's best practices
 - To quickly address bugs when discovered and provide a clean upgrade process
+- To operate on PHP5.4 to PHP7
 - To be fully translatable
-- To be well documented, with real code examples
+- To be well documented, with real code examples where possible
 
 ## Who is it for?
 Primarily this add-on has been developed for use by  website developers who are already familiar with concrete5 and ecommerce concepts.
