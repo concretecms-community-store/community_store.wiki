@@ -1,4 +1,3 @@
-# Current Features
 - Includes An individual Product block, a Product List block and Utility Links block (links to cart and checkout).
 - The ability to add and manage products and view orders via the dashboard.
 - A single page checkout process, where billing and shipping details can be entered, a shipping method selected and a payment method chosen and used.
