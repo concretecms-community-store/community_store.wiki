@@ -4,7 +4,7 @@
 - Multiple Product images, with lightbox option
 - A single page checkout process, where billing and shipping details can be entered, a shipping method selected and a payment method chosen and used.
 - The ability to add and manage products and view orders via the dashboard.
-- The Product block output Structure Data, for Google/Search Engines to recognise
+- The Product block output [Structured Data](https://developers.google.com/structured-data/), for Google/Search Engines to recognise
 - Products can be placed in groups, as well as categorised under pages
 - Ability to display products in grid (1-4 per row), sorting and pagination options
 - Automatic discounts, reusable and one-time discount codes, deducting both fixed value and perctages off of orders
