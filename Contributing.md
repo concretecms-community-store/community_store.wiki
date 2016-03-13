@@ -24,4 +24,18 @@ After this has been done your code my be critiqued for correctness. You can make
 
 It is suggested that your pull requests feature one fix or feature at a time, rather than a long list of unrelated changes. Smaller pull requests are easier to review, but helps to also avoid issues where one aspect is rejected whilst the rest of the pull request is ready to be merged.
 
+## Coding standards
+
+Please write code to the PSR-2 Coding Style defined by the PHP-FIG - http://www.php-fig.org/psr/psr-2/
+
+### Use Statements
+
+Use statements that include Community Store classes should be aliased with the word 'Store'. i.e. use \Concrete\Package\CommunityStore\Src\CommunityStore\Utilities\Price as StorePrice;
+
+### Class/ID Naming
+
+All classes and IDs that relate to functionality/processing should be prefixed with 'store-' and appear first in class lists. Such classes/IDs are therefore meant to always remain in markup to support javascript related functionality. For custom styling purposes, Bootstrap replated classes can be safely removed from elements without concern of breaking functionality.
+
+### Remember to allow for translations
+
 When submitting code, remember to wrap all strings in a t() function, so that text can be translated.
