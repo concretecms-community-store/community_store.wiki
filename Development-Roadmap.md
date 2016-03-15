@@ -22,7 +22,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - Develop SASS/LESS files for core shop output to aid in custom styling
 - PSR-2 for all code
 
-# Considerations
+## Considerations
 - Move cart to database, for recovering carts, perhaps both, needs discussion
 - Swap to using thumbnail from file manager for lists?
 - Associate logos with shipping methods (useful ?)
