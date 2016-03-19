@@ -1,27 +1,27 @@
 At this point in time the focus is on bug fixing and stability. In the near future, further features will be added. If you wish to work on an item please indicate this via an issue to avoid duplication of efforts.
 
 ## Items that need testing
- Real-world test of Paypal (hasn't been done for a while, this is now a separate add-on)
-- Setups that create new user accounts and add user groups would benefit from further testing.
-- Check management of order statuses/histories. Someone may be able to comment on whether this is the best way to manage these status
-- Shipping methods in general would benefit from validation testing
+- [ ] Real-world test of Paypal (hasn't been done for a while, this is now a separate add-on)
+- [ ] Setups that create new user accounts and add user groups would benefit from further testing.
+- [ ] Check management of order statuses/histories. Someone may be able to comment on whether this is the best way to manage these status
+- [ ] Shipping methods in general would benefit from validation testing
 
 ## Priority development (not required to have a fully functioning shop but expected features)
 - [ ] Additional Order attributes - currently being worked
-- Layout of product, product list block add/edit interfaces, add tabs or at least two columns
-- Discount codes should be able to be directly entered on checkout screen
-- Size options on Product and Product List blocks to control thumbnail/image sizes
-- Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
-- Translations need updating
+- [x] Layout of product, product list block add/edit interfaces, add tabs or at least two columns
+- [ ] Discount codes should be able to be directly entered on checkout screen
+- [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
+- [ ] Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
+- [ ] Translations need updating
 
 ## Important complex development (future work based on feature requests and discussion)
-- Data export CSVs - (maybe as a separate add-on)
-- Replace all manual SQL queries with doctrine equivalents
-- Related products panel/block
-- Check for any payment methods before deleting package (ask them to be deleted first)
-- Product filter and/or advanced search (price range, category filter)
-- Develop SASS/LESS files for core shop output to aid in custom styling
-- PSR-2 for all code
+- [ ] Data export CSVs - (maybe as a separate add-on)
+- [ ] Replace all manual SQL queries with doctrine equivalents
+- [ ] Related products panel/block
+- [ ] Check for any payment methods before deleting package (ask them to be deleted first)
+- [ ] Product filter and/or advanced search (price range, category filter)
+- [ ] Develop SASS/LESS files for core shop output to aid in custom styling
+- [ ] PSR-2 for all code
 
 ## Considerations
 - Move cart to database, for recovering carts, perhaps both, needs discussion
