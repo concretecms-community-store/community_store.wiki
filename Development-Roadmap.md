@@ -8,7 +8,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 
 ## Priority development (not required to have a fully functioning shop but expected features)
 - [ ] Additional Order attributes - currently being worked
-- [x] Layout of product, product list block add/edit interfaces, add tabs or at least two columns
+- [x] <del>Layout of product, product list block add/edit interfaces, add tabs or at least two columns</del>
 - [ ] Discount codes should be able to be directly entered on checkout screen
 - [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
 - [ ] Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
