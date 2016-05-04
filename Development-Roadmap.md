@@ -8,7 +8,6 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 
 ## Priority development (not required to have a fully functioning shop but expected features)
 - [ ] Additional Order attributes - currently being worked
-- [x] <del>Layout of product, product list block add/edit interfaces, add tabs or at least two columns</del>
 - [ ] Discount codes should be able to be directly entered on checkout screen
 - [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
 - [ ] Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
@@ -17,7 +16,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 ## Important complex development (future work based on feature requests and discussion)
 - [ ] Data export CSVs - (maybe as a separate add-on)
 - [ ] Replace all manual SQL queries with doctrine equivalents
-- [ ] Related products panel/block
+- [ ] Related products panel/block (being working on)
 - [ ] Check for any payment methods before deleting package (ask them to be deleted first)
 - [ ] Product filter and/or advanced search (price range, category filter)
 - [ ] Develop SASS/LESS files for core shop output to aid in custom styling
