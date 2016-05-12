@@ -1,7 +1,7 @@
 At this point in time the focus is on bug fixing and stability. In the near future, further features will be added. If you wish to work on an item please indicate this via an issue to avoid duplication of efforts.
 
 ## Items that need testing
-- [ ] Real-world test of Paypal (hasn't been done for a while, this is now a separate add-on)
+- [X] <del>Real-world test of Paypal (hasn't been done for a while, this is now a separate add-on)</del>
 - [ ] Setups that create new user accounts and add user groups would benefit from further testing.
 - [ ] Check management of order statuses/histories. Someone may be able to comment on whether this is the best way to manage these status
 - [ ] Shipping methods in general would benefit from validation testing
