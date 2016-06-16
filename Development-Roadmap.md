@@ -3,7 +3,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 ## Items that need testing
 - [X] <del>Real-world test of Paypal (hasn't been done for a while, this is now a separate add-on)</del>
 - [ ] Setups that create new user accounts and add user groups would benefit from further testing.
-- [ ] Check management of order statuses/histories. Someone may be able to comment on whether this is the best way to manage these status
+- [X] Check management of order statuses/histories. Someone may be able to comment on whether this is the best way to manage these status
 - [ ] Shipping methods in general would benefit from validation testing
 
 ## Priority development (not required to have a fully functioning shop but expected features)
