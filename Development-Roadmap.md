@@ -10,14 +10,16 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - [ ] Additional Order attributes - currently being worked
 - [x] <del>Discount codes should be able to be directly entered on checkout screen</del>
 - [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
+- [ ] Custom sort orders for categories/groups
 - [ ] Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
-- [ ] Automatic number of products in categories to be stored against attributes
-- [ ] Translations need updating
+- [ ] Automatic number of products in categories to be stored against attributes, page list template to support
+- [ ] Drop down option to re-order product list blocks (common across other ecommerce systems)
+- [ ] Translations probably need updating
 
 ## Important complex development (future work based on feature requests and discussion)
 - [ ] Data export CSVs - (maybe as a separate add-on)
 - [ ] Replace all manual SQL queries with doctrine equivalents
-- [ ] Related products panel/block (being working on)
+- [x] Related products panel/block (being working on)
 - [ ] Check for any payment methods before deleting package (ask them to be deleted first)
 - [ ] Product filter and/or advanced search (price range, category filter)
 - [ ] Develop SASS/LESS files for core shop output to aid in custom styling
