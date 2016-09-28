@@ -11,6 +11,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - [x] <del>Discount codes should be able to be directly entered on checkout screen</del>
 - [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
 - [ ] Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')
+- [ ] Automatic number of products in categories to be stored against attributes
 - [ ] Translations need updating
 
 ## Important complex development (future work based on feature requests and discussion)
