@@ -7,7 +7,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - [ ] Shipping methods in general would benefit from validation testing
 
 ## Priority development (not required to have a fully functioning shop but expected features)
-- [ ] Additional Order attributes - currently being worked
+- [x] Additional Order attributes - complete, but may need some work in emails
 - [x] <del>Discount codes should be able to be directly entered on checkout screen</del>
 - [ ] Size options on Product and Product List blocks to control thumbnail/image sizes
 - [ ] Custom sort orders for categories/groups
