@@ -13,6 +13,7 @@
 - Product options and variations (e.g. for product sizes, colour combinations), product attributes
 - Stock level tracking and restricting, both for product and combinations of options ('variations')
 - Product options can have different prices, shipping values and images
+- Products can have a list of related products, lists can be displayed via Product List block
 - Included flexible shipping calculations, including free shipping options
 - Sales statistics and reports
 - Ability to apply multiple tax classes and rates
@@ -21,3 +22,4 @@
 - Stripe, Paypal and 'Invoice' payment methods
 - Pluggable shipping calculations/methods
 - Concrete5 'Events', fired when orders are placed and when products are added/edited/deleted
+- CLI reset commands available, to clear store of orders, products, discounts
