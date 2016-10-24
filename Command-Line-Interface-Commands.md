@@ -4,7 +4,7 @@ This command is useful if you have been testing an install and which to clear te
 
     cstore:reset [<type>]
 
-Where the type option is:
+Where the type options are:
 * orders
 * products
 * discounts
