@@ -7,3 +7,4 @@
 * [Payment Gateways](https://github.com/concrete5-community-store/community_store/wiki/Payment-Gateways)
 * [Shipping Methods](https://github.com/concrete5-community-store/community_store/wiki/Shipping-Methods)
 * [Events](https://github.com/concrete5-community-store/community_store/wiki/Events)
+* [CLI Commands](https://github.com/concrete5-community-store/community_store/wiki/Command-Line-Interface-Commands)
