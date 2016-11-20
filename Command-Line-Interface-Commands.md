@@ -9,3 +9,5 @@ Where the type options are:
 * products
 * discounts
 * all - combining all three options above
+
+See the [concrete5 documentation covering how to run CLI commands](http://documentation.concrete5.org/developers/appendix/cli-commands)
