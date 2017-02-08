@@ -7,7 +7,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - [x] <del>Custom sort orders for categories/groups</del>
 - [x] <del>Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')</del>
 - [ ] Automatic number of products in categories to be stored against attributes, page list template to support
-- [ ] Drop down option to re-order product list blocks (common across other ecommerce systems)
+- [x] <del>Drop down option to re-order product list blocks (common across other ecommerce systems)</del>
 - [ ] Translations probably need updating
 
 ## Important complex development (future work based on feature requests and discussion)
