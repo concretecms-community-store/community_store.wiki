@@ -5,10 +5,12 @@ Currently available:
 
 ## Stripe - https://stripe.com
 https://github.com/concrete5-community-store/community_store_stripe
+
 The add-on supports two different ways of presenting a credit card form; a traditional on page form, as well as Stripe's checkout overlay - https://stripe.com/checkout.
 
 ## PayPal Standard
 https://github.com/concrete5-community-store/community_store_paypal_standard
+
 This method is where a customer will temporarily visit paypal to make a payment and is redirect back to the store afterward.'
 
 ## Authorize.Net - http://www.authorize.net/ 
