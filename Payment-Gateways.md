@@ -16,6 +16,9 @@ This method is where a customer will temporarily visit paypal to make a payment 
 ## Authorize.Net - http://www.authorize.net/ 
 https://github.com/concrete5-community-store/community_store_authorize_net
 
+## Square - https://squareup.com
+https://github.com/Babinsky/community_store_square
+
 ## Pin Payments - https://pin.net.au/ 
 https://github.com/concrete5-community-store/community_store_pin_payments
 
