@@ -22,4 +22,7 @@ The on_community_store_order_status_update event also includes the previous stat
 
 The community_store_event_examples package includes sample code as to how to subscribe to and use the data from all the events above - https://github.com/concrete5-community-store/community_store_event_example
 
+## Slack Integration
+To hook into events and send notifications to Slack, try the package: https://github.com/a3020/slife_community_store
+
 Additional events may be added in the future.
