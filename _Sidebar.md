@@ -8,3 +8,4 @@
 * [Shipping Methods](https://github.com/concrete5-community-store/community_store/wiki/Shipping-Methods)
 * [Events](https://github.com/concrete5-community-store/community_store/wiki/Events)
 * [CLI Commands](https://github.com/concrete5-community-store/community_store/wiki/Command-Line-Interface-Commands)
+* [Who Uses Community Store](https://github.com/concrete5-community-store/community_store/wiki/Who-uses-Community-Store)
