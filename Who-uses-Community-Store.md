@@ -2,8 +2,10 @@ Here's a list of websites we know of that use Community Store.
 
 Feel free to send us a link to yours if you want it featured here.
 
-* https://www.bloodandironjewellery.com/
-* http://www.lanesend.com.au/
-* https://www.mama-organica.co.uk
-* https://www.streamhygiene.co.uk
-* https://www.dutyfree.ca/products/wines
+* [Blood & Iron](https://www.bloodandironjewellery.com/) - Creator of unique jewelry and medieval inspired pieces
+* [Lane's End](http://www.lanesend.com.au/) - Producers of hand crafted premium Chardonnay and Pinot Noir
+* [Mama Organica](https://www.mama-organica.co.uk) - Our Mission - To promote well-being during and after pregnancy for you and your baby
+* [Stream Hygien](https://www.streamhygiene.co.uk) - Washroom innovation, brilliant hygienic solutions
+* [Peace Bridge Duty Free](https://www.dutyfree.ca)
+* [Laser Physics](https://www.laserphysics.co.uk/) - Laser safety, lasers & photonics
+* [Total Looks](http://www.totallooks.co.uk/) - Harpenden's beauty therapist
