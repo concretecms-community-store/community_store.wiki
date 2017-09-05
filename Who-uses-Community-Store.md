@@ -10,3 +10,4 @@ Feel free to send us a link to yours if you want it featured here.
 * [Laser Physics](https://www.laserphysics.co.uk/) - Laser safety, lasers & photonics
 * [Total Looks](http://www.totallooks.co.uk/) - Harpenden's beauty therapist
 * [WMB Expo](https://www.wmbexpo.com/exhibitor-resources) - Business innovation expo of western mass
+* [Dent Brakes](https://www.dentbrakes.com/) - Premium Kart Braking Systems
