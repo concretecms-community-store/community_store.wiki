@@ -25,6 +25,9 @@ https://github.com/concrete5-community-store/community_store_pin_payments
 ## SOFORT - https://www.sofort.com
 https://github.com/concrete5-community-store/community_store_sofort
 
+## Mollie - https://www.mollie.com
+https://github.com/concrete5-community-store/community_store_mollie
+
 ## Developing additional gateways
 
 The Stripe add-on is suggested as a good starting point to create a new payment method. The credit card form included in this add-on is generic and not specific to Stripe.
