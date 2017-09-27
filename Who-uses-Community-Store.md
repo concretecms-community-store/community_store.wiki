@@ -11,4 +11,4 @@ Feel free to send us a link to yours if you want it featured here.
 * [Total Looks](http://www.totallooks.co.uk/) - Harpenden's beauty therapist
 * [WMB Expo](https://www.wmbexpo.com/exhibitor-resources) - Business innovation expo of western mass
 * [Dent Brakes](https://www.dentbrakes.com/) - Premium Kart Braking Systems
-* [Palace Beautiful](https://palacebeautiful.co.uk/about/author) - Author Ruth Broomhall teaching resources
+* [Palace Beautiful](https://palacebeautiful.co.uk/about/author) - Author Ruth Broomhall's teaching resources
