@@ -12,7 +12,7 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 
 ## Important complex development (future work based on feature requests and discussion)
 - [ ] Data export CSVs - (maybe as a separate add-on)
-- [ ] Replace all manual SQL queries with doctrine equivalents
+- [x] Replace all manual SQL queries with doctrine equivalents - good enough
 - [x] Related products panel/block (being working on)
 - [ ] Check for any payment methods before deleting package (ask them to be deleted first)
 - [ ] Product filter and/or advanced search (price range, category filter)
