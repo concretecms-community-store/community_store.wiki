@@ -17,10 +17,8 @@ At this point in time the focus is on bug fixing and stability. In the near futu
 - [ ] Check for any payment methods before deleting package (ask them to be deleted first)
 - [ ] Product filter and/or advanced search (price range, category filter)
 - [ ] Develop SASS/LESS files for core shop output to aid in custom styling
-- [ ] PSR-2 for all code
 
 ## Considerations
-- Move cart to database, for recovering carts, perhaps both, needs discussion
 - Swap to using thumbnail from file manager for lists?
 - Associate logos with shipping methods (useful ?)
 - Integration with - https://www.easypost.com/ - [complete](https://github.com/concrete5-community-store/community_store_easypost)
