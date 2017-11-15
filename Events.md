@@ -7,15 +7,15 @@ Another usage example is for when you need to do some additional processing when
 Currently there are six events that can be subscribed to:
 
 ### Order events
-**on_community_store_order** - when a new order is placed
-**on_community_store_order_status_update** - when an order changes status (but not initially)
-**on_community_store_payment_complete** - when an order is marked as paid (via a gateway or manually)
+* **on_community_store_order** - when a new order is placed
+* **on_community_store_order_status_update** - when an order changes status (but not initially)
+* **on_community_store_payment_complete** - when an order is marked as paid (via a gateway or manually)
 
 ### Product events
-**on_community_store_product_add** - when a new product is added
-**on_community_store_product_update** - when an existing product is updated
-**on_community_store_product_delete** - when a product is deleted
-**on_community_store_product_duplicate** - when a product is duplicated
+* **on_community_store_product_add** - when a new product is added
+* **on_community_store_product_update** - when an existing product is updated
+* **on_community_store_product_delete** - when a product is deleted
+* **on_community_store_product_duplicate** - when a product is duplicated
 
 When these events are fired, the event object passed includes the order or product it relates so. In the case of when a product is updated, or duplicated, the event object includes both the before and after products. 
 
