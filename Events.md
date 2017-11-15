@@ -8,7 +8,7 @@ Currently there are six events that can be subscribed to:
 
 ### Order events
 **on_community_store_order** - when a new order is placed
-**on_community_store_order_status_update** - when a order changes status (but not initially)
+**on_community_store_order_status_update** - when an order changes status (but not initially)
 **on_community_store_payment_complete** - when an order is marked as paid (via a gateway or manually)
 
 ### Product events
