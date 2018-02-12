@@ -1,6 +1,7 @@
 * [Home](https://github.com/concrete5-community-store/community_store/wiki)
 * [Current Features](https://github.com/concrete5-community-store/community_store/wiki/Current-Features)
 * [Getting Started](https://github.com/concrete5-community-store/community_store/wiki/Getting-Started)
+* [Updating](https://github.com/concrete5-community-store/community_store/wiki/Updating)
 * [Development Roadmap](https://github.com/concrete5-community-store/community_store/wiki/Development-Roadmap)
 * [Contributing](https://github.com/concrete5-community-store/community_store/wiki/Contributing)
 * [Supported Languages](https://github.com/concrete5-community-store/community_store/wiki/Supported-Languages)
