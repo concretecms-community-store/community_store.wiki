@@ -28,6 +28,15 @@ https://github.com/concrete5-community-store/community_store_sofort
 ## Mollie - https://www.mollie.com
 https://github.com/concrete5-community-store/community_store_mollie
 
+## DPS Payment Express - https://www.paymentexpress.com
+https://github.com/JeRoNZ/community_store_dps_pxpay
+
+## Worldpay - https://www.worldpay.com
+https://github.com/concrete5-community-store/community_store_worldpay_hosted
+
+## Payrexx - https://www.payrexx.com/
+https://github.com/concrete5-community-store/community_store_payrexx
+
 ## Developing additional gateways
 
 The Stripe add-on is suggested as a good starting point to create a new payment method. The credit card form included in this add-on is generic and not specific to Stripe.
