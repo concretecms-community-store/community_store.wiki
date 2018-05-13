@@ -14,3 +14,4 @@ Feel free to send us a link to yours if you want it featured here.
 * [Palace Beautiful](https://palacebeautiful.co.uk/about/author) - Author Ruth Broomhall's teaching resources
 * [Complete Print Online](https://www.completeprintonline.co.uk/) - Offers a wide range of fast, reliable and affordable printed matter
 * [BlackDog Games](https://blackdoggames.uk/) - Luxury Gaming Tables
+* [Foto Prints](https://foto-prints.uk/) - Photographic Prints
