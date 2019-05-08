@@ -2,6 +2,7 @@ Here's a list of websites we know of that use Community Store.
 
 Feel free to send us a link to yours if you want it featured here.
 
+* [3DReactions](https://www.3dreactions.com/) - Amazing 3D Printing, 3D Scanning, and 3D Photography Technology
 * [Blood & Iron](https://www.bloodandironjewellery.com/) - Creator of unique jewelry and medieval inspired pieces
 * [Lane's End](http://www.lanesend.com.au/) - Producers of hand crafted premium Chardonnay and Pinot Noir
 * [Mama Organica](https://www.mama-organica.co.uk) - Our Mission - To promote well-being during and after pregnancy for you and your baby
@@ -15,4 +16,4 @@ Feel free to send us a link to yours if you want it featured here.
 * [Complete Print Online](https://www.completeprintonline.co.uk/) - Offers a wide range of fast, reliable and affordable printed matter
 * [BlackDog Games](https://blackdoggames.uk/) - Luxury Gaming Tables
 * [Foto Prints](https://foto-prints.uk/) - Photographic Prints
-* [MDI](https://www.mdius.com/) - Manufacturer of Floats, Pumps and Relays. Distributor of Wastewater Products.
+* [MDI](https://www.mdius.com/) - Manufacturer of Floats, Pumps and Relays. Distributor of Wastewater Products
