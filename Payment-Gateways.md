@@ -3,7 +3,7 @@ Additional payment methods can be installed as separate add-ons.
 
 Currently available:
 
-### Stripe Checkout - https://stripe.com/docs/payments/checkout
+## Stripe Checkout - https://stripe.com/docs/payments/checkout
 https://github.com/concrete5-community-store/community_store_stripe_checkout
 (if you need to meet SCA regulations, use this payment method for Stripe)
 
