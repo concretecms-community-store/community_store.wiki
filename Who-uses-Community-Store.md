@@ -19,5 +19,5 @@ Feel free to send us a link to yours if you want it featured here.
 * [MDI](https://www.mdius.com/) - Manufacturer of Floats, Pumps and Relays. Distributor of Wastewater Products
 * [Fire Extinguishers Online](https://www.fireextinguishersonline.co.nz/) - Fire Extinguishers from NZ
 * [Motaprint](https://www.motaprint.co.uk/) - The Motor Trade's Favourite Printer
-* [The Receipt Book Compnay](https://www.receiptbook.co.uk/) - The Home for Your Business Books, Pads and Forms!
+* [The Receipt Book Company](https://www.receiptbook.co.uk/) - The Home for Your Business Books, Pads and Forms!
 * [Zoe Jenkins Art](https://www.zoejenkinsart.co.uk/) - Beautiful Personalised House Portraits
