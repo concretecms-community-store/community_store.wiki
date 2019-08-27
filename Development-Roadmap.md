@@ -1,25 +1,9 @@
-At this point in time the focus is on bug fixing and stability. In the near future, further features will be added. If you wish to work on an item please indicate this via an issue to avoid duplication of efforts.
+At this point in time the focus is on bug fixing and stability. 
 
-## Priority development (not required to have a fully functioning shop but expected features)
-- [x] Additional Order attributes - complete, but may need some work in emails
-- [x] <del>Discount codes should be able to be directly entered on checkout screen</del>
-- [X] <del>Size options on Product and Product List blocks to control thumbnail/image sizes</del>
-- [x] <del>Custom sort orders for categories/groups</del>
-- [x] <del>Additional entered/selectable Product options, offer text, textarea, checkbox, hidden as well as existing select option (e.g. 'Name to write on card')</del>
-- [ ] Automatic number of products in categories to be stored against attributes, page list template to support
-- [x] <del>Drop down option to re-order product list blocks (common across other ecommerce systems)</del>
-- [ ] Translations probably need updating
+There is also a goal that this project follows concrete5's coding 'best practice', to ensure future compatibility, and also to act as a good example of concrete5 development. With this in mind there are aspects of Community Store that could be refactored.
 
-## Important complex development (future work based on feature requests and discussion)
-- [ ] Data export CSVs - (maybe as a separate add-on)
-- [x] Replace all manual SQL queries with doctrine equivalents - good enough
-- [x] Related products panel/block (being working on)
-- [ ] Check for any payment methods before deleting package (ask them to be deleted first)
-- [x] Product filter and/or advanced search (price range, category filter)
-- [ ] Develop SASS/LESS files for core shop output to aid in custom styling
+Some broader consideration for improvements are:
+- improving product reports and exports
+- splitting up some of the larger dashboard view template into individual page templates
+- refactoring the Cart object/handling
 
-## Considerations
-- Swap to using thumbnail from file manager for lists - [complete] as option
-- Associate logos with shipping methods (useful ?)
-- Integration with - https://www.easypost.com/ - [complete](https://github.com/concrete5-community-store/community_store_easypost)
-- Product option set (pre configured options)
