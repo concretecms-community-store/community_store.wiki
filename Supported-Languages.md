@@ -1,9 +1,7 @@
-Release packages include all available translations and the time of release, but if you are needing to download translations at another time refer http://concrete5.github.io/package-translations/.
+Translations are now managed for this project at https://translate.concrete5.org/translate/package/community_store
+This is the same translation system used for concrete5 add-ons in the official marketplace, meaning that you can visit /index.php/dashboard/system/basics/multilingual/update within your concrete5 installation to download and install/update the most up-to-date translation. 
 
-The default language of Community Store is English, but there are either complete (or close to complete) translations in:
-- French
-- German
-- Dutch
-- Japanese
+To provide translations, please register/login at the above link.
 
-and hopefully more to come!
+In the past, translations have been directly stored alongside the project. If you are starting a new translation on translate.concrete5.org, you may find that existing translations at https://github.com/concrete5-community-store/community_store/tree/master/languages provide a good starting point.
+
