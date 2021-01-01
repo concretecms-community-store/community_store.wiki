@@ -7,7 +7,10 @@ Currently available:
 https://github.com/concrete5-community-store/community_store_stripe_checkout
 (if you need to meet SCA regulations, use this payment method for Stripe)
 
-## Stripe - https://stripe.com
+## Stripe Elements - https://stripe.com/docs/payments/accept-a-payment?integration=elements
+https://github.com/concrete5-community-store/community_store_stripe_elements
+
+## Stripe (legacy) - https://stripe.com
 https://github.com/concrete5-community-store/community_store_stripe
 
 The add-on supports two different ways of presenting a credit card form; a traditional on page form, as well as Stripe's checkout overlay - https://stripe.com/checkout.
