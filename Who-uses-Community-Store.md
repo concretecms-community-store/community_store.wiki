@@ -2,6 +2,7 @@ Here's a list of websites we know of that use Community Store. The latest additi
 
 Feel free to send us a link to yours if you want it featured here.
 
+* [concrete5.dk](https://webshopdemo.concrete5.dk) - Example multilingual store, showing a wide range of functionality and styling
 * [3DReactions](https://www.3dreactions.com/) - Amazing 3D Printing, 3D Scanning, and 3D Photography Technology
 * [Blood & Iron](https://www.bloodandironjewellery.com/) - Creator of unique jewelry and medieval inspired pieces
 * [Lane's End](http://www.lanesend.com.au/) - Producers of handcrafted premium Chardonnay and Pinot Noir
