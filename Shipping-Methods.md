@@ -2,7 +2,7 @@ While the Community Store package includes some flexible shipping calculation me
 
 A shipping method can look at all aspects of an order to determine one or more shipping options/prices, with there being effectively no limit as to how complex it needs to be.
 
-The example shipping method provided at https://github.com/concrete5-community-store/community_store_shipping_example
+The example shipping method provided at https://github.com/concretecms-community-store/community_store_shipping_example
 can be used as a reference for the naming and structure required in a shipping method add-on. You can take this example method, rename the classes and folders (replacing 'example' with whatever you need) and then expand on it as necessary.
 
 Each method has at least three files:
