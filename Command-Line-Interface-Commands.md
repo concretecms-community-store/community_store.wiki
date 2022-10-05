@@ -10,4 +10,4 @@ Where the type options are:
 * discounts
 * all - combining all three options above
 
-See the [concrete5 documentation covering how to run CLI commands](http://documentation.concrete5.org/developers/appendix/cli-commands)
+See the [Concrete CMS documentation covering how to run CLI commands](https://documentation.concretecms.org/developers/framework/console-commands-and-jobs/command-line-interface-cli-commands)
