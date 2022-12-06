@@ -24,7 +24,7 @@ This method is where a customer will temporarily visit paypal to make a payment 
 https://github.com/concretecms-community-store/community_store_authorize_net
 
 ## Square - https://squareup.com
-https://github.com/Babinsky/community_store_square
+https://github.com/baxterdmutt/community_store_squareup
 
 ## Pin Payments - https://pin.net.au/ 
 https://github.com/concretecms-community-store/community_store_pin_payments
