@@ -1,5 +1,3 @@
-![Community Store - for Concrete CMS](https://raw.githubusercontent.com/concretecms-community-store/community_store_resources/master/community-store-title.png)
-
 ## What is Community Store?
 
 Community Store is a free and open-source online shop/cart add-on for the content management system Concrete CMS.
